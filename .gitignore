@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin build error logs
+.kotlin/
+
+# Claude Code session files
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Large ML model assets — not tracked; obtain separately (see CLAUDE.md)
+# Vosk Hindi model (~50 MB): bundled in APK but not in git
+app/src/main/assets/vosk-model-hi-0.22/
+# E5 ONNX model + tokenizer (~135 MB): download from HF, see scripts/precompute_taxonomy_vectors.py
+app/src/main/assets/e5/model_quantized.onnx
+app/src/main/assets/e5/tokenizer.json
+
+# Test audio files and converted intermediates
+Audio_files/
+
+# Pre-existing binary embedding assets (superseded by Tier 3 E5)
+app/src/main/assets/phrase_embeddings.bin
+app/src/main/assets/cluster_centroids.bin
+app/src/main/assets/embeddings_meta.json
